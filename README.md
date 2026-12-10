@@ -27,4 +27,4 @@ Scroll-driven opening, a portfolio organized by room, real Google reviews, a Wha
 
 ### Work with me
 
-Need a website or landing page, or want to know where your leads come from? Open to freelance projects.
+Need a website or landing page, or want to know where your leads come from? Open to freelance projects: **[hire me on Upwork](https://www.upwork.com/freelancers/~01f05179eb9b776efc)**.
