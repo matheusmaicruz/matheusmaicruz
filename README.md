@@ -11,7 +11,7 @@ Web developer in **São Paulo, Brazil**. I build fast, custom websites for small
 
 **[Madefran](https://github.com/matheusmaicruz/madefran)**: a new website for a high-end custom woodwork shop in São Paulo, in business since 1987.
 Scroll-driven opening, a portfolio organized by room, real Google reviews, a WhatsApp quote form with photo upload, and Google Ads conversions through GTM.
-🔗 Live: [madefran.com.br](https://www.madefran.com.br)
+🔗 [See the website](https://www.madefran.com.br/index.html.desativado)
 
 [![Madefran website](https://raw.githubusercontent.com/matheusmaicruz/madefran/main/prints/desktop-inicio.jpg)](https://github.com/matheusmaicruz/madefran)
 
